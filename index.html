@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda de ropa online</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Tienda de ropa online</h1>
+
+      <p>Seleccioná un producto y agregalo al carrito</p>
+
+      <select id="productoSelect"></select>
+
+      <input type="number" id="cantidadInput" placeholder="Cantidad" min="1" />
+
+      <p id="mensajeError" class="error"></p>
+
+      <div class="botones">
+        <button id="agregarBtn">Agregar al carrito</button>
+        <button id="vaciarBtn">Vaciar carrito</button>
+      </div>
+
+      <h2>Carrito</h2>
+      <ul id="carritoLista"></ul>
+
+      <h3 id="total"></h3>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
